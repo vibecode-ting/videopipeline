@@ -5,7 +5,7 @@
     "file_size": "267 MB",
     "file_name": "VideoPipelineSuite.Version.1.4.2.zip",
     "platform": "Windows 10/11",
-    "github_release_url": "https://github.com/PyaaeSoneHtoo/Video_Pipeline_Suite/releases/download/v1.4.2/VideoPipelineSuite.Version.1.4.2.zip",
+    "github_release_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.2/VideoPipelineSuite.Version.1.4.2.zip",
     "cloud_storage_url": "",
     "changelog_my": [
       "📡 24/7 Autonomous Channel Watchdog (Live) — Source Telegram Channel & Topic များသို့ ဗီဒီယို အသစ်တင်တိုင်း အလိုအလျောက် Download -> AI Ad Cut -> Auto Renamer -> TikTok/Telegram Upload လုပ်ဆောင်ပေးခြင်း",
@@ -29,12 +29,12 @@
   "macos": {
     "version": "v1.4.2",
     "release_date": "2026-11-27",
-    "file_size": "147 MB (Apple Silicon) / 197 MB (Intel)",
+    "file_size": "140 MB (Apple Silicon DMG) / 118 MB (ZIP)",
     "file_name": "VideoPipelineSuite-v1.4.2-macos.dmg",
     "platform": "macOS 12.0+ (Apple Silicon & Intel)",
-    "github_release_url": "https://github.com/PyaaeSoneHtoo/Video_Pipeline_Suite/releases/download/v1.4.2/VideoPipelineSuite-v1.4.2-macos.dmg",
-    "apple_silicon_url": "https://github.com/PyaaeSoneHtoo/Video_Pipeline_Suite/releases/download/v1.4.2/VideoPipelineSuite-v1.4.2-macos.dmg",
-    "intel_url": "https://github.com/PyaaeSoneHtoo/Video_Pipeline_Suite/releases/download/v1.4.2/VideoPipelineSuite-v1.4.2-macos-intel.dmg",
+    "github_release_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.2/VideoPipelineSuite-v1.4.2-macos.dmg",
+    "apple_silicon_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.2/VideoPipelineSuite-v1.4.2-macos.dmg",
+    "intel_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.2/VideoPipelineSuite-v1.4.2-macos.zip",
     "cloud_storage_url": "",
     "changelog_my": [
       "📡 24/7 Autonomous Channel Watchdog (Live) — Source Telegram Channel များသို့ ဗီဒီယို အသစ်တင်တိုင်း အလိုအလျောက် Download -> AI Ad Cut -> Auto Renamer -> Auto Upload လုပ်ဆောင်ပေးခြင်း",
@@ -56,10 +56,10 @@
   "android": {
     "version": "v1.4.2",
     "release_date": "2026-11-27",
-    "file_size": "45.1 MB",
+    "file_size": "45.3 MB",
     "file_name": "VideoPipelineSuite-v1.4.2.apk",
     "platform": "Android 8.0+",
-    "github_release_url": "https://github.com/PyaaeSoneHtoo/videopipeline-android/releases/download/v1.4.2-android/VideoPipelineSuite-v1.4.2.apk",
+    "github_release_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.2/VideoPipelineSuite-v1.4.2.apk",
     "cloud_storage_url": "",
     "changelog_my": [
       "✂️ Lossless Trimmer Keyframe & A/V Sync Fix — Video ဖြတ်တောက်ရာတွင် SEEK_TO_PREVIOUS_SYNC ဖြင့် IDR Keyframe အတိအကျ စတင်စေပြီး Audio နှင့် Timeline တိုက်ညှိပေးထားသောကြောင့် ဗီဒီယိုအစ အမည်းရောင်/ပျက်စီးခြင်းနှင့် အသံနောက်ကျခြင်းများ မရှိတော့ခြင်း",
@@ -108,12 +108,12 @@
   "linux": {
     "version": "v1.4.2",
     "release_date": "2026-11-27",
-    "file_size": "165 MB (.deb) / 158 MB (.tar.gz)",
+    "file_size": "217 MB (.deb) / 277 MB (.tar.gz)",
     "file_name": "videopipelinesuite_1.4.2_amd64.deb",
     "platform": "Linux (Ubuntu / Debian / Linux Mint)",
-    "github_release_url": "https://github.com/PyaaeSoneHtoo/Video_Pipeline_Suite/releases/download/v1.4.2/videopipelinesuite_1.4.2_amd64.deb",
-    "deb_url": "https://github.com/PyaaeSoneHtoo/Video_Pipeline_Suite/releases/download/v1.4.2/videopipelinesuite_1.4.2_amd64.deb",
-    "tarball_url": "https://github.com/PyaaeSoneHtoo/Video_Pipeline_Suite/releases/download/v1.4.2/VideoPipelineSuite-v1.4.2-linux-x86_64.tar.gz",
+    "github_release_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.2/videopipelinesuite_1.4.2_amd64.deb",
+    "deb_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.2/videopipelinesuite_1.4.2_amd64.deb",
+    "tarball_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.2/VideoPipelineSuite-v1.4.2-linux-x86_64.tar.gz",
     "cloud_storage_url": "",
     "changelog_my": [
       "📡 24/7 Autonomous Channel Watchdog (Live) — Source Channel များသို့ ဗီဒီယို အသစ်တင်တိုင်း အလိုအလျောက် Download -> AI Ad Cut -> Auto Renamer -> Auto Upload လုပ်ဆောင်ပေးခြင်း",
