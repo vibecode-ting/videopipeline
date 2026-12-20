@@ -134,17 +134,17 @@
     {
       "version": "v1.4.1 (macOS DMG)",
       "release_date": "2026-11-21",
-      "github_release_url": "https://github.com/PyaaeSoneHtoo/Video_Pipeline_Suite/releases/download/v1.4.1/VideoPipelineSuite-v1.4.1-macos.dmg"
+      "github_release_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.1/VideoPipelineSuite-v1.4.1-macos.dmg"
     },
     {
       "version": "v1.4.1 (Linux .deb)",
       "release_date": "2026-11-21",
-      "github_release_url": "https://github.com/PyaaeSoneHtoo/Video_Pipeline_Suite/releases/download/v1.4.1/videopipelinesuite_1.4.1_amd64.deb"
+      "github_release_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.1/videopipelinesuite_1.4.1_amd64.deb"
     },
     {
       "version": "v1.4.1 (Android APK)",
       "release_date": "2026-11-21",
-      "github_release_url": "https://github.com/PyaaeSoneHtoo/videopipeline-android/releases/download/v1.4.1-android/VideoPipelineSuite-v1.4.1.apk"
+      "github_release_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.1/VideoPipelineSuite-v1.4.1.apk"
     }
   ]
 }
