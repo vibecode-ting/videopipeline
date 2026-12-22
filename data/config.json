@@ -19,9 +19,9 @@
   },
   "forms": {
     "provider": "railway",
-    "order_endpoint": "https://videopipeline-bot-production.up.railway.app/api/order",
-    "payment_endpoint": "https://videopipeline-bot-production.up.railway.app/api/payment",
-    "contact_endpoint": "https://videopipeline-bot-production.up.railway.app/api/contact",
+    "order_endpoint": "https://bot.myanmardev.com/api/order",
+    "payment_endpoint": "https://bot.myanmardev.com/api/payment",
+    "contact_endpoint": "https://bot.myanmardev.com/api/contact",
     "web3forms_key": "YOUR_WEB3FORMS_ACCESS_KEY"
   },
   "payment_methods": [
