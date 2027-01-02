@@ -1,150 +1,156 @@
-{
-  "latest": {
-    "version": "v1.4.2",
-    "release_date": "2026-11-28",
-    "file_size": "267 MB",
-    "file_name": "VideoPipelineSuite.Version.1.4.2.zip",
-    "platform": "Windows 10/11",
-    "github_release_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.2/VideoPipelineSuite.Version.1.4.2.zip",
-    "cloud_storage_url": "",
-    "changelog_my": [
-      "📡 24/7 Autonomous Channel Watchdog (Live) — Source Telegram Channel & Topic များသို့ ဗီဒီယို အသစ်တင်တိုင်း အလိုအလျောက် Download -> AI Ad Cut -> Auto Renamer -> TikTok/Telegram Upload လုပ်ဆောင်ပေးခြင်း",
-      "🏷️ Stage 2.5 Auto Renamer Integration — 1-Click Pipeline ထဲတွင် Telegram Message ID ဖယ်ရှားခြင်း၊ Regex နှင့် Gemini AI နာမည်ပြန်စီခြင်းတို့ကို တိုက်ရိုက် ချိတ်ဆက်ထည့်သွင်းခြင်း",
-      "⚡ Streaming Fast Upload Engine & FloodWait Recovery — ဖိုင်ကြီးများ Upload တင်ရာတွင် RAM သုံးစွဲမှု နည်းပါးစေပြီး Rate Limit ဖြစ်ပါက Auto Retry နှင့် ချက်ချင်း Stop Cancel ပြုလုပ်နိုင်ခြင်း",
-      "☁️ Accurate UTC Cloud Scheduler (schedule_date) — PC ပိတ်ထားသည့်တိုင် Telegram Cloud တွင် သတ်မှတ်ထားသော UTC အချိန်အတိုင်း တိကျစွာ Post တင်ပေးခြင်း",
-      "🖼️ Stage 4 Video Metadata & Thumbnail Auto-Attach — Pipeline မှ Telegram သို့ တင်သည့် ဗီဒီယိုများတွင် Resolution/Duration Streaming Attributes နှင့် Thumbnail အလိုအလျောက် ထည့်သွင်းပေးခြင်း",
-      "📊 Accurate Real-Time Upload Speed Tracker — Uploader နှင့် Studio တွင် တကယ့် MB/s မြန်နှုန်းကို တိကျစွာ တွက်ချက်ပြသပေးခြင်း",
-      "📷 1-Click Instant QR Code Login & Default MTProto Keys — Developer API ID/Hash မလိုဘဲ QR Scan ဖြင့် ချက်ချင်းချိတ်ဆက်နိုင်ခြင်း"
-    ],
-    "changelog_en": [
-      "📡 Live 24/7 Autonomous Channel Watchdog — Continuously monitors source Telegram channels/topics and automatically runs Download -> AI Ad Cut -> Auto Renamer -> Upload when new videos arrive",
-      "🏷️ Stage 2.5 Batch Renamer Pipeline Integration — Clean Telegram message IDs, format series names with Regex, or rename with Gemini AI directly inside 1-Click Pipeline",
-      "⚡ Streaming Chunk Uploader with Retries & Stop Support — Streams large files without loading entire binaries into RAM, retries FloodWait/transient errors, and honors immediate user cancellation",
-      "☁️ UTC-Accurate Native Telegram Cloud Scheduler (schedule_date) — Converts scheduled times accurately to UTC so posts publish reliably on Telegram servers even when PC is off",
-      "🖼️ Stage 4 Streaming Metadata & Auto-Thumbnails — Probes FFprobe video dimensions/duration (DocumentAttributeVideo) and embeds thumbnails on Pipeline Telegram uploads",
-      "📊 Real-Time Upload Speed Tracking — Fixed byte-delta speed calculation across Telegram Uploader and Studio",
-      "📷 1-Click Instant QR Code Login & Built-in MTProto Keys — Instant QR connection with zero manual API ID/Hash setup"
-    ]
-  },
-  "macos": {
-    "version": "v1.4.2",
-    "release_date": "2026-11-27",
-    "file_size": "140 MB (Apple Silicon DMG) / 118 MB (ZIP)",
-    "file_name": "VideoPipelineSuite-v1.4.2-macos.dmg",
-    "platform": "macOS 12.0+ (Apple Silicon & Intel)",
-    "github_release_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.2/VideoPipelineSuite-v1.4.2-macos.dmg",
-    "apple_silicon_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.2/VideoPipelineSuite-v1.4.2-macos.dmg",
-    "intel_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.2/VideoPipelineSuite-v1.4.2-macos.zip",
-    "cloud_storage_url": "",
-    "changelog_my": [
-      "📡 24/7 Autonomous Channel Watchdog (Live) — Source Telegram Channel များသို့ ဗီဒီယို အသစ်တင်တိုင်း အလိုအလျောက် Download -> AI Ad Cut -> Auto Renamer -> Auto Upload လုပ်ဆောင်ပေးခြင်း",
-      "🏷️ Stage 2.5 Auto Renamer Integration — 1-Click Pipeline ထဲတွင် Batch Renamer (Strip ID / Regex / Gemini AI) တိုက်ရိုက် ပါဝင်လာခြင်း",
-      "⚡ Streaming Fast Upload Engine — RAM သုံးစွဲမှု နည်းပါးစွာ Chunked Upload တင်ပေးပြီး FloodWait Auto-Retry နှင့် Instant Cancel ပါဝင်ခြင်း",
-      "☁️ UTC-Accurate Cloud Scheduler & Real Speed Tracker — schedule_date UTC အချိန် ညှိပေးခြင်းနှင့် MB/s မြန်နှုန်း တိကျစွာ ပြသပေးခြင်း",
-      "🖼️ Stage 4 Video Metadata & Thumbnail Auto-Attach — Pipeline Telegram upload များတွင် DocumentAttributeVideo နှင့် Auto Thumbnail ထည့်သွင်းပေးခြင်း",
-      "🍎 macOS AppTranslocation Fix & Native Apple Silicon + Intel DMG Installers"
-    ],
-    "changelog_en": [
-      "📡 Live 24/7 Autonomous Channel Watchdog — Continuously monitors source channels/topics and automatically runs Download -> AI Ad Cut -> Auto Renamer -> Upload",
-      "🏷️ Stage 2.5 Auto Renamer Integration — Clean Telegram message IDs or format series episodes inside 1-Click Pipeline",
-      "⚡ Streaming Chunk Uploader — Bounded RAM streaming with FloodWait/transient error retries and instant Stop cancellation",
-      "☁️ UTC-Accurate Telegram Cloud Scheduler & Real Byte-Delta Speed Tracking",
-      "🖼️ Stage 4 Video Metadata (DocumentAttributeVideo) & Auto Thumbnail Extraction",
-      "🍎 macOS AppTranslocation Fix & Native Apple Silicon (M1–M4) + Intel DMG Installers"
-    ]
-  },
-  "android": {
-    "version": "v1.4.2",
-    "release_date": "2026-11-27",
-    "file_size": "45.3 MB",
-    "file_name": "VideoPipelineSuite-v1.4.2.apk",
-    "platform": "Android 8.0+",
-    "github_release_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.2/VideoPipelineSuite-v1.4.2.apk",
-    "cloud_storage_url": "",
-    "changelog_my": [
-      "✂️ Lossless Trimmer Keyframe & A/V Sync Fix — Video ဖြတ်တောက်ရာတွင် SEEK_TO_PREVIOUS_SYNC ဖြင့် IDR Keyframe အတိအကျ စတင်စေပြီး Audio နှင့် Timeline တိုက်ညှိပေးထားသောကြောင့် ဗီဒီယိုအစ အမည်းရောင်/ပျက်စီးခြင်းနှင့် အသံနောက်ကျခြင်းများ မရှိတော့ခြင်း",
-      "📷 1-Click Instant QR Code Login — Telegram App မှ QR Code Scan ဖတ်ရုံဖြင့် OTP စောင့်စရာမလိုဘဲ ချက်ချင်း Sign In ဝင်နိုင်ခြင်း",
-      "⚡ Default Embedded MTProto Keys — Developer API ID/Hash ထည့်သွင်းရန် မလိုတော့ဘဲ တိုက်ရိုက်အသုံးပြုနိုင်ခြင်း",
-      "🤖 PC နှင့် ၁၀၀% တူညီသော Gemini 3.x Model Lineup (gemini-3-flash-preview, 3.5-flash-lite, 3.8-flash)",
-      "🔓 Restricted Channel Video များပါ မူရင်း Quality အတိုင်း Download ဆွဲနိုင်ခြင်း (2 GB+ အထိ)",
-      "📤 Native MTProto Video Uploader Studio & Batch Renamer"
-    ],
-    "changelog_en": [
-      "✂️ Lossless Trimmer Keyframe & A/V Sync Fix — Seeks video first using SEEK_TO_PREVIOUS_SYNC anchored to the IDR keyframe and aligns audio timestamps cleanly to eliminate black/corrupted intro frames and A/V drift",
-      "📷 1-Click Instant QR Code Login — Scan QR code with Telegram on your phone for immediate authentication without SMS delays",
-      "⚡ Built-in MTProto App Keys — Pre-configured developer credentials with zero manual API setup required",
-      "🤖 100% Matching PC Gemini 3.x Model Lineup & Auto-Cascade Fallback",
-      "🔓 Download Restricted Channel & Post Videos at original quality (up to 2 GB+)",
-      "📤 Native MTProto Video Uploader Studio & Batch Renamer"
-    ]
-  },
-  "ios": {
-    "version": "v1.4.1",
-    "release_date": "2026-11-21",
-    "file_size": "28.2 MB",
-    "file_name": "VideoPipelineSuite-v1.4.1-unsigned.ipa",
-    "platform": "iOS 16.0+ (MTProto Unsigned IPA)",
-    "github_release_url": "https://github.com/PyaaeSoneHtoo/videopipeline-ios/releases/download/v1.4.1-ios/VideoPipelineSuite-v1.4.1-unsigned.ipa",
-    "cloud_storage_url": "",
-    "changelog_my": [
-      "📷 1-Click Instant QR Code Login — Telegram App (Settings > Devices > Link Desktop Device) မှ CoreImage QR Code Scan ဖတ်ရုံဖြင့် ချက်ချင်းချိတ်ဆက်နိုင်ခြင်း",
-      "⚡ Default Embedded MTProto Keys — Developer API ID/Hash ရှာဖွေထည့်သွင်းရန် မလိုတော့ဘဲ တိုက်ရိုက်အသုံးပြုနိုင်ခြင်း",
-      "🤖 PC နှင့် ၁၀၀% တူညီသော Gemini 3.x Model များသို့ အဆင့်မြှင့်တင်ခြင်း (gemini-3-flash-preview, 3.5-flash-lite, 3.8-flash)",
-      "🛡️ ပျက်ပြယ်သွားသော Model အဟောင်းများ (gemini-2.5-flash, 2.0, 1.5) ၏ 404 Error များကို အပြီးတိုင် ဖယ်ရှားရှင်းလင်းပေးခြင်း",
-      "⚡ 1-Tap 'Send OTP Verification Code' ဖြင့် MTProto ချိတ်ဆက်ပြီး OTP တစ်ပြိုင်နက် ပို့ဆောင်နိုင်ခြင်း",
-      "🔓 Restricted Channel Video များပါ မူရင်း Quality အတိုင်း Download ဆွဲနိုင်ခြင်း (2 GB+ အထိ)",
-      "📤 MTProto Uploader Studio (Channels & Groups ဆီ တိုက်ရိုက် Upload တင်နိုင်ခြင်း)"
-    ],
-    "changelog_en": [
-      "📷 1-Click Instant QR Code Login — Scan QR code with Telegram on your phone to log in in 2 seconds without typing credentials",
-      "⚡ Built-in MTProto App Keys — Pre-configured developer credentials with zero manual API setup required",
-      "🤖 100% Matching PC Gemini 3.x Model Lineup (gemini-3-flash-preview, 3.5-flash-lite, 3.8-flash)",
-      "🛡️ Fully filtered out retired/deprecated models (gemini-2.5-flash, 2.0, 1.5) preventing 404 errors completely",
-      "⚡ 1-Tap 'Send OTP Verification Code' connects MTProto and triggers OTP in one step",
-      "🔓 Download Restricted Channel & Post Videos at original quality (up to 2 GB+)",
-      "📤 Native MTProto Video Uploader to your channels & groups"
-    ]
-  },
-  "linux": {
-    "version": "v1.4.2",
-    "release_date": "2026-11-27",
-    "file_size": "217 MB (.deb) / 277 MB (.tar.gz)",
-    "file_name": "videopipelinesuite_1.4.2_amd64.deb",
-    "platform": "Linux (Ubuntu / Debian / Linux Mint)",
-    "github_release_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.2/videopipelinesuite_1.4.2_amd64.deb",
-    "deb_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.2/videopipelinesuite_1.4.2_amd64.deb",
-    "tarball_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.2/VideoPipelineSuite-v1.4.2-linux-x86_64.tar.gz",
-    "cloud_storage_url": "",
-    "changelog_my": [
-      "📡 24/7 Autonomous Channel Watchdog (Live) — Source Channel များသို့ ဗီဒီယို အသစ်တင်တိုင်း အလိုအလျောက် Download -> AI Ad Cut -> Auto Renamer -> Auto Upload လုပ်ဆောင်ပေးခြင်း",
-      "🏷️ Stage 2.5 Auto Renamer Integration & Stage 4 Metadata/Thumbnail Auto-Attach",
-      "⚡ Streaming Chunk Upload Engine — Low RAM usage, FloodWait retry နှင့် Stop cancellation ပါဝင်ခြင်း",
-      "☁️ UTC-Accurate Cloud Scheduler (schedule_date) & Real-Time Speed Tracker",
-      "🐧 Native Linux Debian (.deb) & Portable Tarball Package for Ubuntu, Debian & Linux Mint"
-    ],
-    "changelog_en": [
-      "📡 Live 24/7 Autonomous Channel Watchdog — Monitors source channels/topics and runs Download -> AI Ad Cut -> Auto Renamer -> Auto Upload automatically",
-      "🏷️ Stage 2.5 Auto Renamer Integration & Stage 4 Streaming Metadata/Thumbnail Embedding",
-      "⚡ Streaming Chunk Uploader with bounded memory, FloodWait retries, and instant Stop cancellation",
-      "☁️ UTC-Accurate Cloud Scheduler (schedule_date) & Real Byte-Delta Speed Tracking",
-      "🐧 Native Linux Debian (.deb) & Portable Tarball Package for Ubuntu, Debian, Linux Mint and x86_64 distributions"
-    ]
-  },
-  "previous": [
-    {
-      "version": "v1.4.1 (macOS DMG)",
-      "release_date": "2026-11-21",
-      "github_release_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.1/VideoPipelineSuite-v1.4.1-macos.dmg"
-    },
-    {
-      "version": "v1.4.1 (Linux .deb)",
-      "release_date": "2026-11-21",
-      "github_release_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.1/videopipelinesuite_1.4.1_amd64.deb"
-    },
-    {
-      "version": "v1.4.1 (Android APK)",
-      "release_date": "2026-11-21",
-      "github_release_url": "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.1/VideoPipelineSuite-v1.4.1.apk"
-    }
-  ]
+﻿{
+    "latest":  {
+                   "version":  "v1.5.0",
+                   "release_date":  "2027-01-02",
+                   "file_size":  "267 MB",
+                   "file_name":  "VideoPipelineSuite.Version.1.5.0.zip",
+                   "platform":  "Windows 10/11",
+                   "github_release_url":  "https://github.com/vibecode-ting/videopipeline/releases/download/v1.5.0/VideoPipelineSuite.Version.1.5.0.zip",
+                   "cloud_storage_url":  "",
+                   "changelog_my":  [
+                                        "v1.5.0: Gemini + Local LLM ensemble ad cutter, Vulkan GPU local LLM, more local/cloud LLM options, Stop Server button, VRAM fix",
+                                        "ðŸ“¡ 24/7 Autonomous Channel Watchdog (Live) â€” Source Telegram Channel \u0026 Topic á€™á€»á€¬á€¸á€žá€­á€¯á€· á€—á€®á€’á€®á€šá€­á€¯ á€¡á€žá€…á€ºá€á€„á€ºá€á€­á€¯á€„á€ºá€¸ á€¡á€œá€­á€¯á€¡á€œá€»á€±á€¬á€€á€º Download -\u003e AI Ad Cut -\u003e Auto Renamer -\u003e TikTok/Telegram Upload á€œá€¯á€•á€ºá€†á€±á€¬á€„á€ºá€•á€±á€¸á€á€¼á€„á€ºá€¸",
+                                        "ðŸ·ï¸ Stage 2.5 Auto Renamer Integration â€” 1-Click Pipeline á€‘á€²á€á€½á€„á€º Telegram Message ID á€–á€šá€ºá€›á€¾á€¬á€¸á€á€¼á€„á€ºá€¸áŠ Regex á€”á€¾á€„á€·á€º Gemini AI á€”á€¬á€™á€Šá€ºá€•á€¼á€”á€ºá€…á€®á€á€¼á€„á€ºá€¸á€á€­á€¯á€·á€€á€­á€¯ á€á€­á€¯á€€á€ºá€›á€­á€¯á€€á€º á€á€»á€­á€á€ºá€†á€€á€ºá€‘á€Šá€·á€ºá€žá€½á€„á€ºá€¸á€á€¼á€„á€ºá€¸",
+                                        "âš¡ Streaming Fast Upload Engine \u0026 FloodWait Recovery â€” á€–á€­á€¯á€„á€ºá€€á€¼á€®á€¸á€™á€»á€¬á€¸ Upload á€á€„á€ºá€›á€¬á€á€½á€„á€º RAM á€žá€¯á€¶á€¸á€…á€½á€²á€™á€¾á€¯ á€”á€Šá€ºá€¸á€•á€«á€¸á€…á€±á€•á€¼á€®á€¸ Rate Limit á€–á€¼á€…á€ºá€•á€«á€€ Auto Retry á€”á€¾á€„á€·á€º á€á€»á€€á€ºá€á€»á€„á€ºá€¸ Stop Cancel á€•á€¼á€¯á€œá€¯á€•á€ºá€”á€­á€¯á€„á€ºá€á€¼á€„á€ºá€¸",
+                                        "â˜ï¸ Accurate UTC Cloud Scheduler (schedule_date) â€” PC á€•á€­á€á€ºá€‘á€¬á€¸á€žá€Šá€·á€ºá€á€­á€¯á€„á€º Telegram Cloud á€á€½á€„á€º á€žá€á€ºá€™á€¾á€á€ºá€‘á€¬á€¸á€žá€±á€¬ UTC á€¡á€á€»á€­á€”á€ºá€¡á€á€­á€¯á€„á€ºá€¸ á€á€­á€€á€»á€…á€½á€¬ Post á€á€„á€ºá€•á€±á€¸á€á€¼á€„á€ºá€¸",
+                                        "ðŸ–¼ï¸ Stage 4 Video Metadata \u0026 Thumbnail Auto-Attach â€” Pipeline á€™á€¾ Telegram á€žá€­á€¯á€· á€á€„á€ºá€žá€Šá€·á€º á€—á€®á€’á€®á€šá€­á€¯á€™á€»á€¬á€¸á€á€½á€„á€º Resolution/Duration Streaming Attributes á€”á€¾á€„á€·á€º Thumbnail á€¡á€œá€­á€¯á€¡á€œá€»á€±á€¬á€€á€º á€‘á€Šá€·á€ºá€žá€½á€„á€ºá€¸á€•á€±á€¸á€á€¼á€„á€ºá€¸",
+                                        "ðŸ“Š Accurate Real-Time Upload Speed Tracker â€” Uploader á€”á€¾á€„á€·á€º Studio á€á€½á€„á€º á€á€€á€šá€·á€º MB/s á€™á€¼á€”á€ºá€”á€¾á€¯á€”á€ºá€¸á€€á€­á€¯ á€á€­á€€á€»á€…á€½á€¬ á€á€½á€€á€ºá€á€»á€€á€ºá€•á€¼á€žá€•á€±á€¸á€á€¼á€„á€ºá€¸",
+                                        "ðŸ“· 1-Click Instant QR Code Login \u0026 Default MTProto Keys â€” Developer API ID/Hash á€™á€œá€­á€¯á€˜á€² QR Scan á€–á€¼á€„á€·á€º á€á€»á€€á€ºá€á€»á€„á€ºá€¸á€á€»á€­á€á€ºá€†á€€á€ºá€”á€­á€¯á€„á€ºá€á€¼á€„á€ºá€¸"
+                                    ],
+                   "changelog_en":  [
+                                        "v1.5.0: Gemini + Local LLM ensemble ad cutter, Vulkan GPU local LLM, more local/cloud LLM options, Stop Server button, VRAM fix",
+                                        "ðŸ“¡ Live 24/7 Autonomous Channel Watchdog â€” Continuously monitors source Telegram channels/topics and automatically runs Download -\u003e AI Ad Cut -\u003e Auto Renamer -\u003e Upload when new videos arrive",
+                                        "ðŸ·ï¸ Stage 2.5 Batch Renamer Pipeline Integration â€” Clean Telegram message IDs, format series names with Regex, or rename with Gemini AI directly inside 1-Click Pipeline",
+                                        "âš¡ Streaming Chunk Uploader with Retries \u0026 Stop Support â€” Streams large files without loading entire binaries into RAM, retries FloodWait/transient errors, and honors immediate user cancellation",
+                                        "â˜ï¸ UTC-Accurate Native Telegram Cloud Scheduler (schedule_date) â€” Converts scheduled times accurately to UTC so posts publish reliably on Telegram servers even when PC is off",
+                                        "ðŸ–¼ï¸ Stage 4 Streaming Metadata \u0026 Auto-Thumbnails â€” Probes FFprobe video dimensions/duration (DocumentAttributeVideo) and embeds thumbnails on Pipeline Telegram uploads",
+                                        "ðŸ“Š Real-Time Upload Speed Tracking â€” Fixed byte-delta speed calculation across Telegram Uploader and Studio",
+                                        "ðŸ“· 1-Click Instant QR Code Login \u0026 Built-in MTProto Keys â€” Instant QR connection with zero manual API ID/Hash setup"
+                                    ]
+               },
+    "macos":  {
+                  "version":  "v1.5.0",
+                  "release_date":  "2027-01-02",
+                  "file_size":  "140 MB (Apple Silicon DMG) / 118 MB (ZIP)",
+                  "file_name":  "VideoPipelineSuite-v1.5.0-macos.dmg",
+                  "platform":  "macOS 12.0+ (Apple Silicon \u0026 Intel)",
+                  "github_release_url":  "https://github.com/vibecode-ting/videopipeline/releases/download/v1.5.0/VideoPipelineSuite-v1.5.0-macos.dmg",
+                  "apple_silicon_url":  "https://github.com/vibecode-ting/videopipeline/releases/download/v1.5.0/VideoPipelineSuite-v1.5.0-macos.dmg",
+                  "intel_url":  "https://github.com/vibecode-ting/videopipeline/releases/download/v1.5.0/VideoPipelineSuite-v1.5.0-macos-intel.zip",
+                  "cloud_storage_url":  "",
+                  "changelog_my":  [
+                                       "v1.5.0: Gemini + Local LLM ensemble ad cutter, Vulkan GPU local LLM, more local/cloud LLM options, Stop Server button, VRAM fix",
+                                       "ðŸ“¡ 24/7 Autonomous Channel Watchdog (Live) â€” Source Telegram Channel á€™á€»á€¬á€¸á€žá€­á€¯á€· á€—á€®á€’á€®á€šá€­á€¯ á€¡á€žá€…á€ºá€á€„á€ºá€á€­á€¯á€„á€ºá€¸ á€¡á€œá€­á€¯á€¡á€œá€»á€±á€¬á€€á€º Download -\u003e AI Ad Cut -\u003e Auto Renamer -\u003e Auto Upload á€œá€¯á€•á€ºá€†á€±á€¬á€„á€ºá€•á€±á€¸á€á€¼á€„á€ºá€¸",
+                                       "ðŸ·ï¸ Stage 2.5 Auto Renamer Integration â€” 1-Click Pipeline á€‘á€²á€á€½á€„á€º Batch Renamer (Strip ID / Regex / Gemini AI) á€á€­á€¯á€€á€ºá€›á€­á€¯á€€á€º á€•á€«á€á€„á€ºá€œá€¬á€á€¼á€„á€ºá€¸",
+                                       "âš¡ Streaming Fast Upload Engine â€” RAM á€žá€¯á€¶á€¸á€…á€½á€²á€™á€¾á€¯ á€”á€Šá€ºá€¸á€•á€«á€¸á€…á€½á€¬ Chunked Upload á€á€„á€ºá€•á€±á€¸á€•á€¼á€®á€¸ FloodWait Auto-Retry á€”á€¾á€„á€·á€º Instant Cancel á€•á€«á€á€„á€ºá€á€¼á€„á€ºá€¸",
+                                       "â˜ï¸ UTC-Accurate Cloud Scheduler \u0026 Real Speed Tracker â€” schedule_date UTC á€¡á€á€»á€­á€”á€º á€Šá€¾á€­á€•á€±á€¸á€á€¼á€„á€ºá€¸á€”á€¾á€„á€·á€º MB/s á€™á€¼á€”á€ºá€”á€¾á€¯á€”á€ºá€¸ á€á€­á€€á€»á€…á€½á€¬ á€•á€¼á€žá€•á€±á€¸á€á€¼á€„á€ºá€¸",
+                                       "ðŸ–¼ï¸ Stage 4 Video Metadata \u0026 Thumbnail Auto-Attach â€” Pipeline Telegram upload á€™á€»á€¬á€¸á€á€½á€„á€º DocumentAttributeVideo á€”á€¾á€„á€·á€º Auto Thumbnail á€‘á€Šá€·á€ºá€žá€½á€„á€ºá€¸á€•á€±á€¸á€á€¼á€„á€ºá€¸",
+                                       "ðŸŽ macOS AppTranslocation Fix \u0026 Native Apple Silicon + Intel DMG Installers"
+                                   ],
+                  "changelog_en":  [
+                                       "v1.5.0: Gemini + Local LLM ensemble ad cutter, Vulkan GPU local LLM, more local/cloud LLM options, Stop Server button, VRAM fix",
+                                       "ðŸ“¡ Live 24/7 Autonomous Channel Watchdog â€” Continuously monitors source channels/topics and automatically runs Download -\u003e AI Ad Cut -\u003e Auto Renamer -\u003e Upload",
+                                       "ðŸ·ï¸ Stage 2.5 Auto Renamer Integration â€” Clean Telegram message IDs or format series episodes inside 1-Click Pipeline",
+                                       "âš¡ Streaming Chunk Uploader â€” Bounded RAM streaming with FloodWait/transient error retries and instant Stop cancellation",
+                                       "â˜ï¸ UTC-Accurate Telegram Cloud Scheduler \u0026 Real Byte-Delta Speed Tracking",
+                                       "ðŸ–¼ï¸ Stage 4 Video Metadata (DocumentAttributeVideo) \u0026 Auto Thumbnail Extraction",
+                                       "ðŸŽ macOS AppTranslocation Fix \u0026 Native Apple Silicon (M1â€“M4) + Intel DMG Installers"
+                                   ]
+              },
+    "android":  {
+                    "version":  "v1.4.2",
+                    "release_date":  "2026-11-27",
+                    "file_size":  "45.3 MB",
+                    "file_name":  "VideoPipelineSuite-v1.4.2.apk",
+                    "platform":  "Android 8.0+",
+                    "github_release_url":  "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.2/VideoPipelineSuite-v1.4.2.apk",
+                    "cloud_storage_url":  "",
+                    "changelog_my":  [
+                                         "âœ‚ï¸ Lossless Trimmer Keyframe \u0026 A/V Sync Fix â€” Video á€–á€¼á€á€ºá€á€±á€¬á€€á€ºá€›á€¬á€á€½á€„á€º SEEK_TO_PREVIOUS_SYNC á€–á€¼á€„á€·á€º IDR Keyframe á€¡á€á€­á€¡á€€á€» á€…á€á€„á€ºá€…á€±á€•á€¼á€®á€¸ Audio á€”á€¾á€„á€·á€º Timeline á€á€­á€¯á€€á€ºá€Šá€¾á€­á€•á€±á€¸á€‘á€¬á€¸á€žá€±á€¬á€€á€¼á€±á€¬á€„á€·á€º á€—á€®á€’á€®á€šá€­á€¯á€¡á€… á€¡á€™á€Šá€ºá€¸á€›á€±á€¬á€„á€º/á€•á€»á€€á€ºá€…á€®á€¸á€á€¼á€„á€ºá€¸á€”á€¾á€„á€·á€º á€¡á€žá€¶á€”á€±á€¬á€€á€ºá€€á€»á€á€¼á€„á€ºá€¸á€™á€»á€¬á€¸ á€™á€›á€¾á€­á€á€±á€¬á€·á€á€¼á€„á€ºá€¸",
+                                         "ðŸ“· 1-Click Instant QR Code Login â€” Telegram App á€™á€¾ QR Code Scan á€–á€á€ºá€›á€¯á€¶á€–á€¼á€„á€·á€º OTP á€…á€±á€¬á€„á€·á€ºá€…á€›á€¬á€™á€œá€­á€¯á€˜á€² á€á€»á€€á€ºá€á€»á€„á€ºá€¸ Sign In á€á€„á€ºá€”á€­á€¯á€„á€ºá€á€¼á€„á€ºá€¸",
+                                         "âš¡ Default Embedded MTProto Keys â€” Developer API ID/Hash á€‘á€Šá€·á€ºá€žá€½á€„á€ºá€¸á€›á€”á€º á€™á€œá€­á€¯á€á€±á€¬á€·á€˜á€² á€á€­á€¯á€€á€ºá€›á€­á€¯á€€á€ºá€¡á€žá€¯á€¶á€¸á€•á€¼á€¯á€”á€­á€¯á€„á€ºá€á€¼á€„á€ºá€¸",
+                                         "ðŸ¤– PC á€”á€¾á€„á€·á€º áá€á€% á€á€°á€Šá€®á€žá€±á€¬ Gemini 3.x Model Lineup (gemini-3-flash-preview, 3.5-flash-lite, 3.8-flash)",
+                                         "ðŸ”“ Restricted Channel Video á€™á€»á€¬á€¸á€•á€« á€™á€°á€›á€„á€ºá€¸ Quality á€¡á€á€­á€¯á€„á€ºá€¸ Download á€†á€½á€²á€”á€­á€¯á€„á€ºá€á€¼á€„á€ºá€¸ (2 GB+ á€¡á€‘á€­)",
+                                         "ðŸ“¤ Native MTProto Video Uploader Studio \u0026 Batch Renamer"
+                                     ],
+                    "changelog_en":  [
+                                         "âœ‚ï¸ Lossless Trimmer Keyframe \u0026 A/V Sync Fix â€” Seeks video first using SEEK_TO_PREVIOUS_SYNC anchored to the IDR keyframe and aligns audio timestamps cleanly to eliminate black/corrupted intro frames and A/V drift",
+                                         "ðŸ“· 1-Click Instant QR Code Login â€” Scan QR code with Telegram on your phone for immediate authentication without SMS delays",
+                                         "âš¡ Built-in MTProto App Keys â€” Pre-configured developer credentials with zero manual API setup required",
+                                         "ðŸ¤– 100% Matching PC Gemini 3.x Model Lineup \u0026 Auto-Cascade Fallback",
+                                         "ðŸ”“ Download Restricted Channel \u0026 Post Videos at original quality (up to 2 GB+)",
+                                         "ðŸ“¤ Native MTProto Video Uploader Studio \u0026 Batch Renamer"
+                                     ]
+                },
+    "ios":  {
+                "version":  "v1.4.1",
+                "release_date":  "2026-11-21",
+                "file_size":  "28.2 MB",
+                "file_name":  "VideoPipelineSuite-v1.4.1-unsigned.ipa",
+                "platform":  "iOS 16.0+ (MTProto Unsigned IPA)",
+                "github_release_url":  "https://github.com/PyaaeSoneHtoo/videopipeline-ios/releases/download/v1.4.1-ios/VideoPipelineSuite-v1.4.1-unsigned.ipa",
+                "cloud_storage_url":  "",
+                "changelog_my":  [
+                                     "ðŸ“· 1-Click Instant QR Code Login â€” Telegram App (Settings \u003e Devices \u003e Link Desktop Device) á€™á€¾ CoreImage QR Code Scan á€–á€á€ºá€›á€¯á€¶á€–á€¼á€„á€·á€º á€á€»á€€á€ºá€á€»á€„á€ºá€¸á€á€»á€­á€á€ºá€†á€€á€ºá€”á€­á€¯á€„á€ºá€á€¼á€„á€ºá€¸",
+                                     "âš¡ Default Embedded MTProto Keys â€” Developer API ID/Hash á€›á€¾á€¬á€–á€½á€±á€‘á€Šá€·á€ºá€žá€½á€„á€ºá€¸á€›á€”á€º á€™á€œá€­á€¯á€á€±á€¬á€·á€˜á€² á€á€­á€¯á€€á€ºá€›á€­á€¯á€€á€ºá€¡á€žá€¯á€¶á€¸á€•á€¼á€¯á€”á€­á€¯á€„á€ºá€á€¼á€„á€ºá€¸",
+                                     "ðŸ¤– PC á€”á€¾á€„á€·á€º áá€á€% á€á€°á€Šá€®á€žá€±á€¬ Gemini 3.x Model á€™á€»á€¬á€¸á€žá€­á€¯á€· á€¡á€†á€„á€·á€ºá€™á€¼á€¾á€„á€·á€ºá€á€„á€ºá€á€¼á€„á€ºá€¸ (gemini-3-flash-preview, 3.5-flash-lite, 3.8-flash)",
+                                     "ðŸ›¡ï¸ á€•á€»á€€á€ºá€•á€¼á€šá€ºá€žá€½á€¬á€¸á€žá€±á€¬ Model á€¡á€Ÿá€±á€¬á€„á€ºá€¸á€™á€»á€¬á€¸ (gemini-2.5-flash, 2.0, 1.5) á 404 Error á€™á€»á€¬á€¸á€€á€­á€¯ á€¡á€•á€¼á€®á€¸á€á€­á€¯á€„á€º á€–á€šá€ºá€›á€¾á€¬á€¸á€›á€¾á€„á€ºá€¸á€œá€„á€ºá€¸á€•á€±á€¸á€á€¼á€„á€ºá€¸",
+                                     "âš¡ 1-Tap \u0027Send OTP Verification Code\u0027 á€–á€¼á€„á€·á€º MTProto á€á€»á€­á€á€ºá€†á€€á€ºá€•á€¼á€®á€¸ OTP á€á€…á€ºá€•á€¼á€­á€¯á€„á€ºá€”á€€á€º á€•á€­á€¯á€·á€†á€±á€¬á€„á€ºá€”á€­á€¯á€„á€ºá€á€¼á€„á€ºá€¸",
+                                     "ðŸ”“ Restricted Channel Video á€™á€»á€¬á€¸á€•á€« á€™á€°á€›á€„á€ºá€¸ Quality á€¡á€á€­á€¯á€„á€ºá€¸ Download á€†á€½á€²á€”á€­á€¯á€„á€ºá€á€¼á€„á€ºá€¸ (2 GB+ á€¡á€‘á€­)",
+                                     "ðŸ“¤ MTProto Uploader Studio (Channels \u0026 Groups á€†á€® á€á€­á€¯á€€á€ºá€›á€­á€¯á€€á€º Upload á€á€„á€ºá€”á€­á€¯á€„á€ºá€á€¼á€„á€ºá€¸)"
+                                 ],
+                "changelog_en":  [
+                                     "ðŸ“· 1-Click Instant QR Code Login â€” Scan QR code with Telegram on your phone to log in in 2 seconds without typing credentials",
+                                     "âš¡ Built-in MTProto App Keys â€” Pre-configured developer credentials with zero manual API setup required",
+                                     "ðŸ¤– 100% Matching PC Gemini 3.x Model Lineup (gemini-3-flash-preview, 3.5-flash-lite, 3.8-flash)",
+                                     "ðŸ›¡ï¸ Fully filtered out retired/deprecated models (gemini-2.5-flash, 2.0, 1.5) preventing 404 errors completely",
+                                     "âš¡ 1-Tap \u0027Send OTP Verification Code\u0027 connects MTProto and triggers OTP in one step",
+                                     "ðŸ”“ Download Restricted Channel \u0026 Post Videos at original quality (up to 2 GB+)",
+                                     "ðŸ“¤ Native MTProto Video Uploader to your channels \u0026 groups"
+                                 ]
+            },
+    "linux":  {
+                  "version":  "v1.5.0",
+                  "release_date":  "2027-01-02",
+                  "file_size":  "217 MB (.deb) / 277 MB (.tar.gz)",
+                  "file_name":  "videopipelinesuite_1.5.0_amd64.deb",
+                  "platform":  "Linux (Ubuntu / Debian / Linux Mint)",
+                  "github_release_url":  "https://github.com/vibecode-ting/videopipeline/releases/download/v1.5.0/videopipelinesuite_1.5.0_amd64.deb",
+                  "deb_url":  "https://github.com/vibecode-ting/videopipeline/releases/download/v1.5.0/videopipelinesuite_1.5.0_amd64.deb",
+                  "tarball_url":  "https://github.com/vibecode-ting/videopipeline/releases/download/v1.5.0/VideoPipelineSuite-v1.5.0-linux-x86_64.tar.gz",
+                  "cloud_storage_url":  "",
+                  "changelog_my":  [
+                                       "v1.5.0: Gemini + Local LLM ensemble ad cutter, Vulkan GPU local LLM, more local/cloud LLM options, Stop Server button, VRAM fix",
+                                       "ðŸ“¡ 24/7 Autonomous Channel Watchdog (Live) â€” Source Channel á€™á€»á€¬á€¸á€žá€­á€¯á€· á€—á€®á€’á€®á€šá€­á€¯ á€¡á€žá€…á€ºá€á€„á€ºá€á€­á€¯á€„á€ºá€¸ á€¡á€œá€­á€¯á€¡á€œá€»á€±á€¬á€€á€º Download -\u003e AI Ad Cut -\u003e Auto Renamer -\u003e Auto Upload á€œá€¯á€•á€ºá€†á€±á€¬á€„á€ºá€•á€±á€¸á€á€¼á€„á€ºá€¸",
+                                       "ðŸ·ï¸ Stage 2.5 Auto Renamer Integration \u0026 Stage 4 Metadata/Thumbnail Auto-Attach",
+                                       "âš¡ Streaming Chunk Upload Engine â€” Low RAM usage, FloodWait retry á€”á€¾á€„á€·á€º Stop cancellation á€•á€«á€á€„á€ºá€á€¼á€„á€ºá€¸",
+                                       "â˜ï¸ UTC-Accurate Cloud Scheduler (schedule_date) \u0026 Real-Time Speed Tracker",
+                                       "ðŸ§ Native Linux Debian (.deb) \u0026 Portable Tarball Package for Ubuntu, Debian \u0026 Linux Mint"
+                                   ],
+                  "changelog_en":  [
+                                       "v1.5.0: Gemini + Local LLM ensemble ad cutter, Vulkan GPU local LLM, more local/cloud LLM options, Stop Server button, VRAM fix",
+                                       "ðŸ“¡ Live 24/7 Autonomous Channel Watchdog â€” Monitors source channels/topics and runs Download -\u003e AI Ad Cut -\u003e Auto Renamer -\u003e Auto Upload automatically",
+                                       "ðŸ·ï¸ Stage 2.5 Auto Renamer Integration \u0026 Stage 4 Streaming Metadata/Thumbnail Embedding",
+                                       "âš¡ Streaming Chunk Uploader with bounded memory, FloodWait retries, and instant Stop cancellation",
+                                       "â˜ï¸ UTC-Accurate Cloud Scheduler (schedule_date) \u0026 Real Byte-Delta Speed Tracking",
+                                       "ðŸ§ Native Linux Debian (.deb) \u0026 Portable Tarball Package for Ubuntu, Debian, Linux Mint and x86_64 distributions"
+                                   ]
+              },
+    "previous":  [
+                     {
+                         "version":  "v1.4.1 (macOS DMG)",
+                         "release_date":  "2026-11-21",
+                         "github_release_url":  "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.1/VideoPipelineSuite-v1.4.1-macos.dmg"
+                     },
+                     {
+                         "version":  "v1.4.1 (Linux .deb)",
+                         "release_date":  "2026-11-21",
+                         "github_release_url":  "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.1/videopipelinesuite_1.4.1_amd64.deb"
+                     },
+                     {
+                         "version":  "v1.4.1 (Android APK)",
+                         "release_date":  "2026-11-21",
+                         "github_release_url":  "https://github.com/vibecode-ting/videopipeline/releases/download/v1.4.1/VideoPipelineSuite-v1.4.1.apk"
+                     }
+                 ]
 }
